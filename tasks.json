@@ -1,0 +1,37 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "cppbuild",
+			"label": "C/C++: g++.exe build active file",
+			"command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+			"args": [
+				"-std=c++17",
+				"-g",
+				"E:\\AHD Projects\\Cpp Project\\OpenCv\\MyOpenCvTest3\\main.cpp",
+				"-o",
+				"E:\\AHD Projects\\Cpp Project\\OpenCv\\MyOpenCvTest3\\MyOpenCvTest3.exe",
+                "-I", "C:/msys64/ucrt64/include/opencv4",
+                "-L", "C:/msys64/ucrt64/lib",
+                "-lopencv_core",
+                "-lopencv_imgproc",
+                "-lopencv_highgui",
+                "-lopencv_videoio",
+                "-lopencv_objdetect",
+                "-lopencv_imgcodecs"
+
+			],
+			"options": {
+				"cwd": "${fileDirname}"
+			},
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"detail": "compiler: C:\\msys64\\ucrt64\\bin\\g++.exe"
+		}
+	]
+}
